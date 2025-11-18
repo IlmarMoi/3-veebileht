@@ -1,4 +1,18 @@
 h1 {
   text-align: center;
-  color: rgb(0, 0, 0);
+  color: rgb(255, 0, 0);
+}
+
+a {
+  color: aqua;
+}
+
+.saapatallad1 {
+  color: rgb(72, 255, 0);
+  text-decoration: line-through;
+}
+
+.viimane {
+  color: rgb(95, 119, 85);
+  text-decoration: line-through;
 }
